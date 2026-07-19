@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Accessible Form UI</title>
+</head>
+<body>
+    <main>
+        <div id="form">
+            <div>
+                <label for="fname">Full Name</label>
+                <input type="text" placeholder="What should we call you?" id="fname" aria-required="true"> 
+                <span class="errormsg">Space for invalid message</span>
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" placeholder="Where shall we reach you?" id="email" aria-required="true">
+                <span class="errormsg">Space for invalid message</span>
+            </div>
+            <div>
+                <label for="passw">Password</label>
+                <div class="pass">
+                    <input type="password" placeholder="XXXXXXXXXX" id="passw" aria-required="true">
+                    <button><i class="fa-solid fa-eye"></i></button>
+                </div> 
+                <span class="errormsg">Space for invalid message</span>
+            </div>
+            <div>
+                <label for="cpassw">Confirm Password</label>
+                <div class="pass">
+                    <input type="password" placeholder="XXXXXXXXXX" id="cpassw" aria-required="true">
+                    <button><i class="fa-solid fa-eye"></i></button>
+                </div> 
+                <span class="errormsg">Space for invalid message</span>
+            </div>
+            <div>
+                <button>Update Profile</button>
+            </div>
+            <div id="pbar">
+               61%
+            </div>
+            <div class="pcomp">
+                Profile Completeness
+            </div>
+            <div class="checklist">
+                <p class="check">Create Account</p>
+                <p class="check">Complete Roadmap Progress</p>
+                <p class="check">Setup Public Profile</p>
+                <p>Complete your first project</p>
+                <p>Invite your Friends</p>
+            </div>
+    </main>
+</body>
+</html>

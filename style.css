@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Google Sans", sans-serif;
+}
+
+/* Styling for the box enclosing the form */
+
+#form {
+    width: 45%;
+    height: 80vh;
+    background-color: #FFFFC7;
+    border-radius: 2rem;
+    box-shadow: 6px 6px 10px #FCAA67;
+    margin: auto;
+    margin-top: 5rem;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+/* Styling the divs inside the form */
+
+#form div {
+    width: 40%;
+    margin: 2%;
+    display: flex;
+    flex-direction: column;
+}
+
+#form div input,label {
+    margin: 1%;
+}
+
+#form div label {
+    font-size: 1.25rem;
+}
+
+#form div input {
+    height: 2rem;
+    width: 15rem;
+    font-size: 1rem;
+    border-radius: 1rem;
+    box-shadow: 2px 2px 8px #473335;
+    border: none;
+    padding: 0.25rem;
+}
+
+#form .pass {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#form .pass button {
+    background-color: #FFFFC7;
+    border: none;
+    margin-left: 1rem;
+}
+
+#form .pass button i {
+   color: black;
+}
+
+#form div button {
+    height: 2.5rem;
+    width: 15rem;
+    font-size: 1rem;
+    border-radius: 1.5rem;
+    margin: auto;
+    border: none;
+    background-color: #B0413E;
+    color: white;
+}
+
+#form #pbar {
+    height: 7.5rem;
+    width: 7.5rem;
+    border: 1.5rem solid white;
+    border-radius: 50%;
+    border-top-color: #473335;
+    border-right-color:#473335;
+    box-shadow: 1px 1px 10px #473335;
+    text-align: center;
+    font-size: 1.25rem;
+    line-height: 7.5rem;
+}
+
+#form .pcomp {
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+#form .checklist {
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 2px 2px 8px #B0413E;
+}
+
+#form .checklist p {
+    line-height: 1.75rem;
+    margin: 0.25rem 0rem 0.25rem 1rem;
+}
+
+#form .checklist .check {
+    text-decoration: line-through;
+    opacity: 0.7; 
+}
+
+input:focus-visible {
+    outline: 3px solid #E24A4A;
+    outline-offset: 2px;
+}
+
+.errormsg {
+    font-size: 0.75rem;
+    margin-top: 0.5rem;
+    margin-left: 0.5rem;
+    opacity: 0.7;
+}
